@@ -1,0 +1,9 @@
+File Cleanup Planner — free-use licence
+
+Permission is granted to use, copy, redistribute and modify this program, including for commercial use, without a licence fee. Redistributed copies must retain this licence and must not misrepresent their origin or changes. No rights to third-party names or marks are granted.
+
+TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE PROGRAM IS PROVIDED "AS IS", WITHOUT WARRANTIES, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. TO THAT SAME EXTENT, ITS PROVIDERS ARE NOT LIABLE FOR LOSS ARISING FROM USE OF THE PROGRAM, INCLUDING LOST DATA. Nothing in this licence excludes or restricts rights, warranties, remedies or liabilities that cannot lawfully be excluded or restricted. This wording is not a promise that every disclaimer is enforceable in every jurisdiction.
+
+Safety notice: deletion is permanent and can fail partway. Review choices and keep a backup of irreplaceable work. File names are hints, not proof of disposability. Windows read tracking is not a complete audit of usage.
+
+No third-party libraries, model weights, fonts or media are bundled. The app depends on system-provided Microsoft .NET Framework and Windows APIs, which are not redistributed by this package.
